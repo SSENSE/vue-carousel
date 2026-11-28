@@ -108,7 +108,7 @@ export default {
 };
 </script>
 
-<style>
+<style scoped>
 .VueCarousel-slide {
   flex-basis: inherit;
   flex-grow: 0;
